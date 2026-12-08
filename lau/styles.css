@@ -4,34 +4,201 @@ h2 is the big text
 h3 is the small text 
 h4 is the footer text 
 */
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Russo+One&display=swap');
+
+body {
+  cursor: url(images/final_solved.png);
+}
 h1 {
-    color: #000;
-    font-size: 2.5em;
-    margin-bottom: 20px;
+    color: #ffffff; 
+    font-size: 18pt; 
 }
 h2 {
-    color: #333;
-    font-size: 2em;
-    margin-bottom: 10px;
+    color: white; 
+    font-size: 2.5em; 
+    font-family: "Russo One", sans-serif;
 }
 h3 {
-    color: #666;
-    font-size: 1.5em;
-    margin-bottom: 10px;
+    color: white; 
+    font-size: 12pt; 
+    font-family: "Nunito Sans", sans-serif;
 }
-.main_button {
-    background-color: #4CAF50;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    cursor: pointer;
+h4 {
+    color: #FFDE3D; 
+    font-size: 2.5em; 
+    font-family: "Russo One", sans-serif;
 }
-#header_img {
-    width: 20px;
-    height: auto;
+h5 {
+    color: #FFDE3D; 
+    font-size: 12pt; 
+    font-family: "Nunito Sans", sans-serif;
+}
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0A5DA6;
 }
 #link_buttons {
+    display: grid;
+    grid-template-columns: 200px auto;
+    align-items: center;
+    height:100px;
+    background-color: #083359; 
+}
+#header_img {
+    width: auto;
+    height: 80px;
+    grid-column: 1-2;
+    padding-left: 20px;
+}
+#links {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+#easy_cube {
+    grid-column: 2-3;
+}
+#home_link {
+    grid-column: 4-5;
+    color: white;
+    text-decoration: none;
+    padding: 30px;
+}
+#tutorials_link {
+    grid-column: 5-6;
+    color: white;
+    text-decoration: none;
+    padding: 30px;
+}
+#links a:hover {
+    color:#0460D9;
+    border-bottom: 2px solid #0460D9;
+}
+#algorithms_link {
+    grid-column: 6-7;
+    color: white;
+    text-decoration: none;
+    padding: 30px;
+}
+#home_main_grid {
+    gap:20px;
+    align-items: center;
+    justify-content: center;
+    background-color: #0A5DA6; 
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width:50%;
+    margin: auto;
+    padding: 50px;
+    align-items: center;
+    text-align: center;
+}
+#home_big_text{
+    grid-column:1/2;
+    grid-row:1/2;
+    align-self: end;
+}
+#home_small_text{
+    grid-column:1/2;
+    grid-row:2/3;
+    align-self: start;
+}
+#home_main_img {
+    grid-column:2/3;
+    grid-row:1/3;
+}
+#home_tut_button {
+    grid-column:1/2;
+    grid-row: 3/4;
+}
+#home_alg_button {
+    grid-column:2/3;
+    grid-row: 3/4;
+}
+
+.main_button {
+    background-color: #16BCEB;
+    color: white;
+    padding: 20px;
+    border: solid 1px #16BCEB;
+    border-radius: 5px;
+    font-size: 30pt;
+    cursor: pointer;
+    height: 100px;
+    width: auto;
+    font-family: "Russo One", sans-serif;
+}
+.main_button:hover {
+    background-color: #FFD32A;
+    border-color: #FFD32A;
+}
+#tutorials_button {
+    font-family: "Russo One", sans-serif;
+}
+#main_img {
+    height: 200px;
+    width: auto;
+    border-radius: 5px;
+}
+main {
+    background-color: #0A5DA6;
+    height: auto;
+}
+
+
+
+
+#footer {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
+    padding: 10px;
+    background-color:#083359;
+}
+
+#footer_img{
+    height: 60px;
+    width:100px;
+    padding-right: 20px;
+} 
+#footer h4 {
+    color: white;
+    font-size: 12pt;
+    padding-left: 20px;
+}
+footer p {
+    font-size: 10pt;
+    text-align: center;
+    color: white;
+}
+#parent_grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    padding: 50px;
+}
+#nested_grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    padding: 50px;
+    border: solid 1px #16BCEB;
+    background-color: #083359;
+}
+h6 {
+    color: white; 
+    font-size: 12pt; 
+    font-family: "Nunito Sans", sans-serif;
+}
+h7 {
+    color: white; 
+    font-size: 10pt; 
+    font-family: "Nunito Sans", sans-serif;
 }

@@ -4,28 +4,45 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Easy Cube</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
          <nav id="link_buttons">
-            <img src="images/Glossy Easy Cube Logo Emblem.png" alt="Easy Cube Logo" id="header_img">
-            <h1>Easy Cube</h1>
-            <a id="home_link" href="">Home</a>
-            <a id="tutorials_link" href="">Tutorials</a>
-            <a id="algorithms_link" href="">Algorithms</a>
+            <a href="index.html">  <img src="images/cube_logo.png" alt="Easy Cube Logo" id="header_img"> </a>
+            
+             <div id="links">
+                <a id="home_link" href="https://rachel-tirrell.github.io/wdd130/lau/index.html">Home</a>
+                <a id="tutorials_link" href="https://rachel-tirrell.github.io/wdd130/lau/tutorial.html">Tutorials</a>
+                <a id="algorithms_link" href="https://rachel-tirrell.github.io/wdd130/lau/algorithm.html">Algorithms</a>
+            </div>
         </nav>
     </header>
     <main>
-        <h2>Rubik's cube </h2>
-        <h3>Making the Rubik’s Cube easier to understand, one turn at a time.</h3>
-        <img src="images/Glossy Rubik’s Cube Spotlight.png" alt="Picture of a Rubik's Cube on a blue background" id="main_img">
-        <button class="main_button">Tutorials</button>
-        <button class="main_button">Algorithms</button>
+        <div id="home_main_grid">
+            <div id="home_big_text">
+                <h2 id="main_big">Rubik's cube</h2>
+                <h3 id="main_small">Making the Rubik’s Cube easier to understand, one turn at a time.</h3>
+            </div>
+            <div id="home_main_img">
+                <img src="images/cube_spotlight.png" alt="Picture of a Rubik's Cube on a blue background" id="main_img">
+            </div>
+            <div id="home_tut_button">
+                <button class="main_button" id="tutorials_button">Tutorials</button>
+            </div>
+            <div id="home_alg_button">
+                <button class="main_button" id="algorithms_button">Algorithms</button>
+            </div>
+            <h3>The target audience for Easy Cube is people of all ages who own or are interested in learning how to solve a Rubik's Cube. This includes beginners who have little or no experience, as well as intermediate users who want to improve their solving skills and learn new algorithms. The website is designed for people who want simple instructions, helpful visuals, and an easy-to-use learning experience.</h3>
+        </div> 
     </main>
     <footer>
-        <img src="images/Glossy Easy Cube Logo Emblem.png" alt="Easy Cube Logo" id="footer_img"> 
-        <h4> Making the Rubik’s Cube easier to understand, one turn at a time.  |   CopyWrite: © 2026 CubeGuide | All rights reserved.</h4>
-        <p></p>
+        <div id="footer">
+            <img src="images/cube_logo.png" alt="Easy Cube Logo" id="footer_img"> 
+            <h5> Making the Rubik’s Cube easier to understand, one turn at a time.</h5>
+            <br>
+            <p>CopyWrite: © 2026 CubeGuide | All rights reserved.</p>
+        </div>
     </footer>
 </body>
 </html>
