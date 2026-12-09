@@ -3,18 +3,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tutorials</title>
+    <title>Easy Cube</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
          <nav id="link_buttons">
-            img src="" alt="Easy Cube Logo" id="header_img">
-            <h1>Easy Cube</h1>
-            <a id="home_link" href="">Home</a>
-            <a id="tutorials_link" href="">Tutorials</a>
-            <a id="algorithms_link" href="">Algorithms</a>
+            <a href="index.html">  <img src="images/cube_logo.png" alt="Easy Cube Logo" id="header_img"> </a>
+            
+             <div id="links">
+                <a id="home_link" href="https://rachel-tirrell.github.io/wdd130/lau/index.html">Home</a>
+                <a id="tutorials_link" href="https://rachel-tirrell.github.io/wdd130/lau/tutorial.html">Tutorials</a>
+                <a id="algorithms_link" href="https://rachel-tirrell.github.io/wdd130/lau/algorithm.html">Algorithms</a>
+            </div>
         </nav>
     </header>
-    
+    <main>
+        <div id="title_algorithm">
+            <div id="algorithm_title_text">
+                <h2>Rubik's Cube Tutorial</h2>
+               
+                <h3>Follow these simple steps to learn how to solve  the Rubik's Cube!</h3>
+            </div>
+            <div id="main_img_algorithm">
+                <img src="images/cube_spotlight.png" alt="Picture of a Rubik's Cube on a blue background" id="main_img">
+            </div>
+        </div>
+        <div id="tutorial_grid">
+            <div id="tut_box_1">
+                <div id="tut_text_1">
+                    <p> Make the White Cross</p>
+                    <p> Get a white cross on the bottom layer.</p>
+                </div>
+                <img src="images/white-cross.png" alt="Picture of a Rubik's Cube with a white cross on top" class="tut_img" id="tut_img_1">
+            </div>
+            <div id="tut_box_2">
+                <div id="tut_text_2">
+                    <p> Add the White Corners</p>
+                    <p> Place white corners on the bottom layer.</p>
+                </div>
+                <img src="images/solved-white-face.png" alt="Picture of a Rubik's Cube with white corners on top" class="tut_img">
+            </div>
+            <div id="tut_box_3">
+                <div id="tut_text_3">
+                    <p> Solve the middle Layer</p>
+                    <p> Put all the middle layer pieces in the correct spots.</p>
+                </div>
+                <img src="images/gray_topped.png" alt="Picture of a Rubik's Cube with the middle layer solved" class="tut_img">
+            </div>
+            <div id="tut_box_4">
+                <div id="tut_text_4">
+                    <p> Make the Yellow Cross</p>
+                    <p> Get a yellow cross on the top layer.</p>
+                </div>
+                <img src="images/gray-corner-stickers.png" alt="Picture of a Rubik's Cube with a yellow cross on top" class="tut_img">
+            </div>
+            <div id="tut_box_5">
+                <div id="tut_text_5">
+                    <p> Position the Yellow Corners</p>
+                    <p> Move the yellow corners to the correct spots.</p>
+                </div>
+                <img src="images/grayed-top-corners.png" alt="Picture of a Rubik's Cube with yellow corners in the correct position" class="tut_img">
+            </div>
+            <div id="tut_box_6">
+                <div id="tut_text_6">
+                    <p> Orient the Yellow Corners</p>
+                    <p> Rotate the yellow corners to solve the cube.</p>
+                </div>
+                <img src="images/final_solved.png" alt="Picture of a solved Rubik's Cube" class="tut_img">
+            </div>  
+        </div>
+           
+    </main>
+    <footer>
+         <div id="footer">
+            <img src="images/cube_logo.png" alt="Easy Cube Logo" id="footer_img"> 
+            <p> Making the Rubik’s Cube easier to understand, one turn at a time.
+            <br>
+            CopyWrite: © 2026 CubeGuide | All rights reserved.</p>
+        </div>
+    </footer>
 </body>
 </html>

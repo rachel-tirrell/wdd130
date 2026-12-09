@@ -17,6 +17,7 @@ h2 {
     color: white; 
     font-size: 2.5em; 
     font-family: "Russo One", sans-serif;
+    padding: 0px;
 }
 h3 {
     color: white; 
@@ -36,14 +37,14 @@ h5 {
 body {
     margin: 0;
     padding: 0;
-    background-color: #0A5DA6;
+    background-color: #022D63;
 }
 #link_buttons {
     display: grid;
     grid-template-columns: 200px auto;
     align-items: center;
     height:100px;
-    background-color: #083359; 
+    background-color: #001C44; 
 }
 #header_img {
     width: auto;
@@ -85,7 +86,7 @@ body {
     gap:20px;
     align-items: center;
     justify-content: center;
-    background-color: #0A5DA6; 
+    background-color: #022D63; 
     display: grid;
     grid-template-columns: 1fr 1fr;
     width:50%;
@@ -118,10 +119,10 @@ body {
 }
 
 .main_button {
-    background-color: #16BCEB;
+    background-color: #53B9FD;
     color: white;
     padding: 20px;
-    border: solid 1px #16BCEB;
+    border: solid 1px #53B9FD;
     border-radius: 5px;
     font-size: 30pt;
     cursor: pointer;
@@ -130,8 +131,8 @@ body {
     font-family: "Russo One", sans-serif;
 }
 .main_button:hover {
-    background-color: #FFD32A;
-    border-color: #FFD32A;
+    background-color: #FEDD3A;
+    border-color: #FEDD3A;
 }
 #tutorials_button {
     font-family: "Russo One", sans-serif;
@@ -142,19 +143,18 @@ body {
     border-radius: 5px;
 }
 main {
-    background-color: #0A5DA6;
+    background-color: #022D63;
     height: auto;
+    width: 95%;
+    align-items: center;
 }
-
-
-
-
 #footer {
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 10px;
-    background-color:#083359;
+    background-color: #001C44;
+    height: 75px;
 }
 
 #footer_img{
@@ -175,30 +175,178 @@ footer p {
 #parent_grid {
     display: grid;
     grid-template-columns: 2fr 1fr;
-    gap: 20px;
-    align-items: center;
+    gap: 30px;
+    align-items: first baseline;
     justify-content: center;
-    margin: auto;
+    margin: 50px;
     padding: 50px;
 }
 #nested_grid {
     display: grid;
     grid-template-columns: 2fr 1fr 1fr;
-    gap: 20px;
+    gap: 5px;
     align-items: center;
     justify-content: center;
-    margin: auto;
-    padding: 50px;
-    border: solid 1px #16BCEB;
-    background-color: #083359;
+    padding: 10px;
+    border: solid 1px #53B9FD;
+    background-color: #001C44;
+    border-radius: 5px;
 }
 h6 {
     color: white; 
     font-size: 12pt; 
     font-family: "Nunito Sans", sans-serif;
+    padding: 0px;
+    line-height: -0.5;
 }
 h7 {
     color: white; 
     font-size: 10pt; 
     font-family: "Nunito Sans", sans-serif;
+}
+
+#helpful_tips {
+    background-color:#001C44;
+    border: solid 1px #53B9FD;
+    border-radius: 5px;
+    padding-left: 40px;
+    align-items:first baseline;
+}
+#basic_moves_review {
+    background-color:#001C44;
+    border: solid 1px #53B9FD;
+    border-radius: 5px;
+    margin-top: 20px;
+    padding: 10px;
+    align-items:first baseline;
+}
+#text_boxes {
+    display: grid;
+    gap: 20px;
+    align-items: center;
+}
+#title_algorithm {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+    width: 50%;
+    margin: 30px;
+    justify-self: center;
+}
+#algorithm_title_text {
+    grid-column: 1/2;
+    grid-row: 1/2;
+    align-self: middle;
+}
+#main_img_algorithm {
+    grid-column: 2/3;
+    grid-row: 1/2;
+}
+#tutorial_grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    align-items: center;
+    text-align: center;
+    width: 80%;
+    margin: auto;
+    margin-bottom: 50px;
+    place-content: center;
+}
+.tut_img {
+    height: 100px;
+    width: auto;
+    border-radius: 5px;
+    align-self: center;
+    padding-left: 10px;
+}
+#tut_box_1 {
+    background-color:#001C44;
+    border: solid 1px #53B9FD;
+    border-radius: 5px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1fr;
+    height: 150px;
+}
+#tut_text_1 {
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+#tut_img_1 {
+    grid-column: 2/3;
+    grid-row: 1/2;
+}
+#tut_box_2 {
+    background-color:#001C44;
+    border: solid 1px #53B9FD;
+    border-radius: 5px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    height: 150px;
+}
+#tut_text_2 {
+    grid-column: 1/2;
+    align-self: middle;
+}
+#tut_img_2 {
+    grid-column: 2/3;
+    align-self: center;
+}
+#tut_box_3 {
+    background-color:#001C44;
+    border: solid 1px #53B9FD;
+    border-radius: 5px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    height: 150px;
+}
+#tut_box_4 {
+    background-color:#001C44;
+    border: solid 1px #53B9FD;
+    border-radius: 5px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    height: 150px;
+}
+#tut_box_5 {
+    background-color:#001C44;
+    border: solid 1px #53B9FD;
+    border-radius: 5px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    height: 150px;
+}
+#tut_box_6 {
+    background-color:#001C44;
+    border: solid 1px #53B9FD;
+    border-radius: 5px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    height: 150px;
+}
+main p {
+    color: white;
+    font-size: 12pt;
+    font-family: "Nunito Sans", sans-serif;
+    padding: 0px;
+    line-height: -0.5;
+}
+ol {
+    color: white;
+    font-size: 12pt;
+    font-family: "Nunito Sans", sans-serif;
+    padding: 0px;
+    line-height: -0.5;
+}
+#number_list {
+    text-indent: 20px;
 }
