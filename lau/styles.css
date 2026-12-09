@@ -73,8 +73,8 @@ body {
     padding: 30px;
 }
 #links a:hover {
-    color:#0460D9;
-    border-bottom: 2px solid #0460D9;
+    color:#53B9FD;
+    border-bottom: 2px solid #53B9FD;
 }
 #algorithms_link {
     grid-column: 6-7;
@@ -176,7 +176,7 @@ footer p {
     display: grid;
     grid-template-columns: 2fr 1fr;
     gap: 30px;
-    align-items: first baseline;
+    align-items: start;
     justify-content: center;
     margin: 50px;
     padding: 50px;
@@ -349,4 +349,9 @@ ol {
 }
 #number_list {
     text-indent: 20px;
+}
+iframe {
+    width: 192px;
+    height: 108px;
+    border: none;
 }
